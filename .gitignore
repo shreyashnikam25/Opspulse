@@ -1,0 +1,19 @@
+# Dependencies (reinstalled via npm install — never pushed to GitHub)
+node_modules/
+
+# Environment secrets (NEVER commit real passwords or database URIs)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local Code0 scratchpad (copy polished entries into README.md before submitting)
+code0-notes.md
