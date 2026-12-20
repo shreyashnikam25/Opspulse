@@ -1,5 +1,14 @@
 # OpsPulse — Service Incident & Ownership Tracker
 
+## Live Deployment
+
+- **Frontend (Vercel):** https://opspulse-psi.vercel.app
+- **Backend API (Render):** https://opspulse-api-9dov.onrender.com/api
+- **Health Check:** https://opspulse-api-9dov.onrender.com/api/health
+- **GitHub Repository:** https://github.com/shreyashnikam25/Opspulse
+
+> Note: The backend runs on Render's free tier, so the first request after inactivity may take ~30–50 seconds to wake up.
+
 A full-stack MERN application for tracking service outages, ownership, severity triage, and incident resolution timelines. Built as the practical assessment for **Frigga Cloud Labs**.
 
 ## Tech Stack
